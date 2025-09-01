@@ -1,0 +1,127 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, #47B9B6, #8F6BFA);
+    background-size: cover;
+    font-family: sans-serif;
+    height: 100vh;
+}
+
+.center_form {
+    max-width: 400px !important;    
+    margin: auto;     
+    padding: 20px;     
+    background: #f9f9f9;  
+    border-radius: 8px;  
+    box-shadow: 0 0 10px rgba(0,0,0,0.1); 
+    display: flex;
+    flex-direction: column;
+    gap: 10px;    
+}
+
+.login-box {
+    width: 320px;
+    height: 520px;
+    background: rgb(80, 77, 77);
+    color: #fff;
+    top: 50%;
+    left: 50%;
+    position: absolute;
+    transform: translate(-50%, -50%);
+    box-sizing: border-box;
+    padding: 70px 30px ;
+}
+
+.login-box .avatar {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    position: absolute;
+    top: -50px;
+    left: calc(50% - 50px);
+}
+
+.login-box h1 {
+    margin: 0;
+    padding: 0 0 20px;
+    text-align: center;
+    font-size: 22px;
+}
+
+
+.login-box label {
+    margin: 0;
+    padding: 0;
+    font-weight: bold;
+    display: block;
+}
+
+.login-box input {
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+.login-box input[type="text"],
+.login-box input[type="email"],
+.login-box input[type="number"],
+.login-box input[type="tel"],
+.login-box input[type="int"],
+.login-box input[type="password"] {
+    border: none;
+    border-bottom: 1px solid #fff;
+    background: transparent;
+    outline: none;
+    height: 40px;
+    color: #47B9B6;
+    font-size: 16px;
+}
+
+.login-box input[type="submit"] {
+    border: none;
+    outline: none;
+    height: 40px;
+    background: #441899;
+    color: rgb(255, 255, 255);
+    font-size: 18px;
+    border-radius: 20px;
+}
+
+
+
+.login-box input[type="submit"]:hover {
+    cursor: pointer;
+    background: #551FBB;
+    color: #551FBB(207, 78, 26);
+}
+
+
+.login-box a {
+    text-decoration: none;
+    font-size: 12px;
+    line-height: 20px;
+    color: rgb(180, 167, 167);
+}
+
+.login-box a:hover {
+    color: #fff;
+}
+
+.select
+{
+    width: 100%;
+    height: 40px;
+    border: none;
+    border-bottom: 1px solid #3b3939;
+    background: transparent;
+    outline: none;
+    color: #47B9B6;
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+.text-primary-custom {
+    --bs-text-opacity: 1;
+    color: #47B9B6 !important;
+}
+
+
